@@ -22,6 +22,7 @@ function AboutSection() {
     {/* Content */}
     <div className="flex-1 max-w-2xl text-left">
       <h4 className="mb-5 leading-6 text-gray-700">
+        Najmat Alarab Documents Clearing is a private document clearing and business consultancy company. We are not affiliated with, endorsed by, or representing any UAE government authority.
         Najmat Alarab Documents Clearing is a trusted consultancy dedicated
         to providing reliable visa, immigration, and document clearing
         services across the UAE. We simplify complex government procedures
