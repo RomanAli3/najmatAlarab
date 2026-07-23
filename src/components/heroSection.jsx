@@ -58,7 +58,7 @@ const ArrayForCards = [
     <span className="   pt-18 md:pt-0 flex-col ml-5 flex ">
     <p className="text-md md:text-2xl lg:text-3xl text-yellow-600 ">YOUR JOURNEY ,OUR EXPERTIES </p>
     <h1 className="text-2xl mt-2  poppins-extralight md:text-5xl lg:text-6xl text-blue-900">Najmat Alarab <br/> Documents Clearing</h1>
-    <p className="text-xs  md:text-md italic  ml-2 text-wrap  mx-auto  max-w-xl">Providing professional visa, immigration, and document clearing services with  accuracy, transparency, and dedicated customer support.</p>
+    <p className="text-xs  md:text-md italic  ml-2 text-wrap  mx-auto  max-w-xl">  Najmat Alarab Documents Clearing is a private document clearing and business consultancy company.Providing professional visa, immigration, and document clearing services with  accuracy, transparency, and dedicated customer support.</p>
     </span>
     <span className="flex gap-4 ml-5  flex-wrap  mt-6">
       <a
