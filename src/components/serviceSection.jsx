@@ -20,60 +20,60 @@ const [serviceLength, setServiceLength] = React.useState(5);
       }
     }, [state.succeeded]);
 
- const servicesData = [
+const servicesData = [
   {
-    title:  "New Business Set Up",
-    icon:"fa-solid fa-building",
+    title: "New Business Set Up",
+    icon: "fa-solid fa-building",
     services: [
-     
-      "New & Renewal Trade License",
+      "New & Renewal Trade License Assistance",
       "Online EJARI (Commercial & Residential)",
-      "Voucher Discount",
-      "2 Years Freelance Visa",
-      "Partner Visa",
-      "Family Visa",
-      "Quota Approval",
-      "Same & Change Location Payment Voucher Available",
-      "Over Stay Fine Remove"
+      "Voucher Discount Assistance",
+      "Freelance Visa Application Assistance",
+      "Partner Visa Assistance",
+      "Family Visa Assistance",
+      "Quota Approval Assistance",
+      "Same & Change Location Payment Voucher Assistance",
+      "Overstay Fine Assistance"
     ]
   },
+
+  {
+    title: "Dubai 2 Year Freelance Visa Assistance",
+    icon: "fa-solid fa-address-card",
+    services: [
+      "Offer Letter (MOL) Assistance",
+      "Labour Approval Assistance",
+      "Visa Application Assistance",
+      "Change of Status Assistance",
+      "Labour Card Assistance",
+      "Medical Test Assistance",
+      "Emirates ID Application Assistance",
+      "Visa Stamping Assistance",
+      "ILOE Insurance Assistance",
+      "NOC Assistance",
+      "WPS Document Assistance"
+    ]
+  },
+
   {
     title: "Dubai 2 Year Freelance Visa",
-    icon:"fa-solid fa-address-card",
+    icon: "fa-solid fa-stopwatch",
     services: [
-      "Offer Letter (MOL)",
-      "Labour Approval",
-      "Visa",
-      "Change of Status",
-      "Labour Card",
-      "Medical",
-      "Emirates ID",
-      "Visa Stamping",
-      "ILOE Insurance",
-      "NOC",
-      "WPS Documents"
+      "New Business Setup Assistance",
+      "New & Renewal Trade License Assistance",
+      "Office, Shop & Residential EJARI Assistance",
+      "Voucher Discount Assistance",
+      "Freelance Visa Application Assistance",
+      "Partner Visa Assistance",
+      "Family Visa Assistance",
+      "Quota Approval Assistance",
+      "Same & Change Location Payment Voucher Assistance"
     ]
   },
-  {
-    title: "Dubai 2 Year Freelance Visa 10 Days Processing Only",
-    icon:"fa-solid fa-stopwatch",
-    
-    services: [
-      "New Business Set Up",
-      "New & Renewal Trade License",
-      "Online Office EJARI, Shop EJARI and Residential EJARI Available",
-      "Voucher Discount",
-      "2 Years Freelance Visa",
-      "Partner Visa",
-      "Family Visa",
-      "Quota Approval",
-      "Same & Change Location Payment Voucher Available"
-    ]
-  },
+
   {
     title: "EJARI Services",
-    icon:"fa-solid fa-file-lines",
-
+    icon: "fa-solid fa-file-lines",
     services: [
       "Separate Office EJARI",
       "Business Center EJARI",
@@ -81,31 +81,32 @@ const [serviceLength, setServiceLength] = React.useState(5);
       "Shop EJARI",
       "Labour Camp EJARI",
       "Warehouse EJARI",
-      "EJARI Required For License Renewal",
-      "EJARI Required For Labour Registration",
-      "EJARI Required For Bank Account Opening"
+      "EJARI Assistance for License Renewal",
+      "EJARI Assistance for Labour Registration",
+      "EJARI Assistance for Bank Account Opening"
     ]
   },
-  {
-    title: "Work Visa / Employment Visa",
-    icon:"fa-solid fa-users",
 
+  {
+    title: "Work Visa / Employment Visa Assistance",
+    icon: "fa-solid fa-users",
     services: [
-      "Professionals Working In UAE",
-      "All Documentation Will Be Provided",
-      "Includes Medical Test, Emirates ID, And Residency",
-      "For Long-Term Stays And Work",
-      "Visa Duration Is 2 Years"
+      "Work Visa Application Assistance",
+      "Documentation Assistance",
+      "Medical Test & Emirates ID Assistance",
+      "Residency Application Assistance",
+      "Long-Term Work Visa Assistance",
+      "Visa Duration Subject to Eligibility & Approval"
     ]
   },
+
   {
     title: "Business Setup In Dubai",
-    icon:"fa-solid fa-briefcase",
-
+    icon: "fa-solid fa-briefcase",
     services: [
-      "Freezone, Mainland & Offshore",
-      "Trade License And PRO Services",
-      "Company Formation Residency Services"
+      "Freezone, Mainland & Offshore Business Setup",
+      "Trade License & PRO Service Assistance",
+      "Company Formation & Residency Assistance"
     ]
   }
 ];

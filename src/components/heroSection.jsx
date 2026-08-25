@@ -6,44 +6,51 @@ function HeroSection(){
 const ArrayForCards = [
   {
     icon: "fa-solid fa-globe",
-    heading: "Visit Visa",
-    para: "Tourist, business, and family visit visas for all major countries."
+    heading: "Visit Visa Assistance",
+    para: "Assistance with tourist, business, and family visit visa applications for various countries."
   },
+
   {
     icon: "fa-solid fa-briefcase",
     heading: "New Business Set Up",
-    para: "Assistance with setting up new businesses in the UAE."
+    para: "Professional assistance with setting up and establishing new businesses in the UAE."
   },
-   {
+
+  {
     icon: "fa-solid fa-stamp",
-    heading: "Visa Stamping",
-    para: "Emirates ID typing , Assistance with visa stamping, renewals, and document processing."
+    heading: "Visa & Document Assistance",
+    para: "Assistance with visa stamping, renewals, Emirates ID typing, and document processing."
   },
+
   {
     icon: "fa-solid fa-id-card",
-    heading: "New & Renewal Trade License",
-    para: "Support for obtaining and renewing trade licenses in Dubai."
+    heading: "Trade License Assistance",
+    para: "Support with new and renewal trade license applications in Dubai."
   },
-   {
+
+  {
     icon: "fa-solid fa-graduation-cap",
-    heading: "Freelance Visa",
-    para: "Freelance work visa assistance for international professionals."
+    heading: "Freelance Visa Assistance",
+    para: "Assistance with freelance visa applications and related documentation for professionals."
   },
+
   {
     icon: "fa-solid fa-users",
-    heading: "Family Visa",
-    para: "Family sponsorship, spouse, and dependent visa services."
+    heading: "Family Visa Assistance",
+    para: "Assistance with family, spouse, and dependent visa applications, subject to eligibility and approval."
   },
+
   {
     icon: "fa-solid fa-file-lines",
-    heading: "Documents Clearing",
-    para: "Document attestation, legalization, and clearance services."
+    heading: "Document Clearing",
+    para: "Professional assistance with document attestation, legalization, typing, and related processing."
   },
+
   {
     icon: "fa-solid fa-people-roof",
-    heading: "PRO Service",
-    para: "PRO, typing, government liaison, and business support services."
-  },
+    heading: "PRO Services",
+    para: "PRO, typing, documentation, and business support assistance for companies in the UAE."
+  }
 ];
     AOS.init();
     return(

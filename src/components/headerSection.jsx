@@ -97,7 +97,7 @@ function HeaderSection() {
         </span>
         <span>
         <button onClick={()=>setContactBtn(true)} className="bg-blue-800 text-white px-3
-         py-1 rounded-md text-sm md:text-lg cursor-pointer poppins-light">Contact</button>
+         py-1 rounded-sm text-sm md:text-lg hover:bg-blue-900 cursor-pointer poppins-light">Contact</button>
         </span>
         </div>:
         <div>
@@ -154,7 +154,7 @@ function HeaderSection() {
       {/* Close Button */}
       <button
         onClick={() => setContactBtn(false)}
-        className="absolute top-2 right-3 text-red-500 hover:text-red-600 cursor-pointer"
+        className="absolute top-2 right-3  text-red-500 hover:text-red-700 cursor-pointer"
       >
         <i className="fa-solid fa-xmark"></i>
       </button>
