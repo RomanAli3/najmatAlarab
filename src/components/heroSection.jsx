@@ -59,9 +59,9 @@ const ArrayForCards = [
     
     <div  alt="Dubai Visa Services" className="absolute top-7 inset-0 bg-[url('/bg4.png')] md:bg-[url('/bg3.png')] bg-cover bg-center"></div>
     <div className="absolute inset-0 smallDevice "></div>
-    <div   data-aos="fade-down"
-     data-aos-easing="linear"
-     data-aos-duration="800" className="relative z-10 ">
+    <div  data-aos="zoom-in"
+     data-aos-duration="1000"
+      className="relative z-10 ">
     <span className="   pt-18 md:pt-0 flex-col ml-5 flex ">
     <p className="text-md md:text-2xl lg:text-3xl text-yellow-600 ">YOUR JOURNEY ,OUR EXPERTIES </p>
     <h1 className="text-2xl mt-2  poppins-extralight md:text-5xl lg:text-6xl text-blue-900">Najmat Alarab <br/> Documents Clearing</h1>

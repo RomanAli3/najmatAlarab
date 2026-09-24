@@ -80,19 +80,19 @@ function HeaderSection() {
             <a onClick={()=>{
               setNavBarLinkColor('Home')
             }}  href="#Home" className={`text-sm md:text-lg
-        font-serif ${navBarLinkColor==='Home'?'text-blue-700 border-b border-blue-700':'text-black'}`}>Home</a>
+         ${navBarLinkColor==='Home'?'text-blue-700 border-b border-blue-700':'text-black'}`}>Home</a>
          <a  onClick={()=>{
               setNavBarLinkColor('About')
             }}  href="#About" className={`text-sm md:text-lg
-        font-serif ${navBarLinkColor==='About'?'text-blue-700 border-b border-blue-700':'text-black'}`}>About</a>
+        ${navBarLinkColor==='About'?'text-blue-700 border-b border-blue-700':'text-black'}`}>About</a>
          <a onClick={()=>{
               setNavBarLinkColor('Service')
             }}  href="#Service" className={` text-sm md:text-lg
-        font-serif ${navBarLinkColor==='Service'?'text-blue-700 border-b border-blue-700':'text-black'}`}>Service</a>
+         ${navBarLinkColor==='Service'?'text-blue-700 border-b border-blue-700':'text-black'}`}>Service</a>
          <a onClick={()=>{
               setNavBarLinkColor('Blog')
             }}  href="#Blog" className={` text-sm md:text-lg
-        font-serif ${navBarLinkColor==='Blog'?'text-blue-700 border-b border-blue-700':'text-black'}`}>Blog</a>
+        ${navBarLinkColor==='Blog'?'text-blue-700 border-b border-blue-700':'text-black'}`}>Blog</a>
         
         </span>
         <span>
@@ -118,21 +118,21 @@ function HeaderSection() {
               setNavBarLinkColor('Home')
               setToggleHeader(false)
             }}  href="#Home" className={`text-sm  md:text-lg
-        font-serif ${navBarLinkColor==='Home'?'text-blue-700 border-b border-blue-700':'text-black'}`}>Home</a>
+        ${navBarLinkColor==='Home'?'text-blue-700 border-b border-blue-700':'text-black'}`}>Home</a>
          <a  onClick={()=>{
               setNavBarLinkColor('About')
               setToggleHeader(false)
             }}  href="#About" className={`text-sm md:text-lg
-        font-serif ${navBarLinkColor==='About'?'text-blue-700 border-b border-blue-700':'text-black'}`}>About</a>
+        ${navBarLinkColor==='About'?'text-blue-700 border-b border-blue-700':'text-black'}`}>About</a>
          <a onClick={()=>{
               setNavBarLinkColor('Service')
               setToggleHeader(false)
             }}  href="#Service" className={` text-sm md:text-lg
-        font-serif ${navBarLinkColor==='Service'?'text-blue-700 border-b border-blue-700':'text-black'}`}>Service</a>
+        ${navBarLinkColor==='Service'?'text-blue-700 border-b border-blue-700':'text-black'}`}>Service</a>
        <a onClick={()=>{
               setNavBarLinkColor('Blog')
             }}  href="#Blog" className={` text-sm md:text-lg
-        font-serif ${navBarLinkColor==='Blog'?'text-blue-700 border-b border-blue-700':'text-black'}`}>Blog</a>
+       ${navBarLinkColor==='Blog'?'text-blue-700 border-b border-blue-700':'text-black'}`}>Blog</a>
         
         </span>
         <span className="w-full ">
