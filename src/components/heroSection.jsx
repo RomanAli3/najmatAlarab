@@ -57,7 +57,7 @@ const ArrayForCards = [
         <>
      <section id="Home" className="relative flex items-start md:items-center  pt-15 h-[99vh] md:h-[95vh] w-full">
     
-    <div  alt="Dubai Visa Services" className="absolute top-7 inset-0 bg-[url('/bg4.png')] md:bg-[url('/bg3.png')] bg-cover bg-center"></div>
+    <div  alt="Dubai Visa Services" className="absolute top-7 inset-0 bg-[url('/bg4.jpg')] md:bg-[url('/bg3.jpg')] bg-cover bg-center"></div>
     <div className="absolute inset-0 smallDevice "></div>
     <div  data-aos="zoom-in"
      data-aos-duration="1000"

@@ -13,7 +13,7 @@ function AboutSection() {
     {/* Image */}
     <div className="flex-1 flex justify-center">
       <img
-        src="/about.png"
+        src="/about.jpg"
         alt="Professional Document Clearing Services in Dubai"
         className="rounded-sm w-full max-w-md"
       />
