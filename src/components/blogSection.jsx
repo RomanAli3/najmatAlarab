@@ -1,69 +1,72 @@
-import React from "react"
-function BlogSection(){
-    const ArrayForPoster=[
-        "/posters/1.jpeg",
-        "/posters/2.jpeg",
-        "/posters/3.jpeg",
-        "/posters/5.jpeg",
-        "/posters/6.jpeg",
-        "/posters/4.jpeg",
+const POSTERS = [1, 2, 3, 5, 6, 4].map((n) => `/posters/${n}.jpeg`)
 
-       
-
-    ]
-    const ArrayForCards = [
-  {
-    icon: "fa-solid fa-thumbs-up",
-    heading: "5+",
-    para: "Years of Experience"
-  },
-
-    {
-    icon: "fa-solid fa-globe",
-    heading: "20+",
-    para: "Countries Served"
-  },
-    {
-    icon: "fa-solid fa-users",
-    heading: "100%",
-    para: "Customer Satisfaction"
-  },
+const STATS = [
+  { icon: "fa-thumbs-up", value: "5+", label: "Years of Experience" },
+  { icon: "fa-globe", value: "20+", label: "Countries Served" },
+  { icon: "fa-users", value: "100%", label: "Customer Satisfaction" },
 ]
-    return(
-        <section className="" id="Blog">
-       <div className="bg-blue-900 text-white flex justify-around ">
-       {ArrayForCards.map((card,index)=>(
-        <div key={index} className="flex  flex-col items-center  gap-4 py-6">
-            <div className="flex justify-center items-center h-14 w-14 rounded-full bg-yellow-600">
-                <i className={`${card.icon} text-2xl text-white`}></i>
-            </div>
-            <div className="text-center">   
-                <h2 className="text-lg font-semibold">{card.heading}</h2>
-                <p>{card.para}</p>
-            </div>
-        </div>
-       ))}</div>
-       <br/>
-<marquee direction="left" scrollAmount="6">
-  <div className="flex items-center gap-4">
-    {[...ArrayForPoster, ...ArrayForPoster].map((poster, index) => (
-      <img
-        key={index}
-        src={poster}
-        onClick={() => window.open(poster, "_blank")}
-        alt={`Poster ${index + 1}`}
-        className="w-64 h-auto cursor-pointer rounded-sm shadow-lg"
-      />
-    ))}
-  </div>
-</marquee>
-        </section>
-    )
+
+const sliderCss = `
+@keyframes poster-scroll { to { transform: translateX(-50%); } }
+.poster-track { animation: poster-scroll 30s linear infinite; }
+.poster-wrap:hover .poster-track,
+.poster-wrap:focus-within .poster-track { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  .poster-track { animation: none; }
+  .poster-wrap { overflow-x: auto; }
 }
+`
 
+function BlogSection() {
+  return (
+    <section id="Blog" className="scroll-mt-28 bg-white">
+      <style>{sliderCss}</style>
 
+      {/* Stats */}
+      <div className="bg-blue-900 text-white">
+        <div className="mx-auto grid max-w-5xl grid-cols-3 gap-3 px-4 py-10">
+          {STATS.map((stat) => (
+            <div key={stat.label} className="flex flex-col items-center gap-3 text-center">
+              <div className="flex h-14 w-14 items-center justify-center rounded-full bg-yellow-600">
+                <i className={`fa-solid ${stat.icon} text-2xl`}></i>
+              </div>
+              <div>
+                <p className="text-2xl font-bold md:text-4xl">{stat.value}</p>
+                <p className="text-xs text-blue-100 md:text-base">{stat.label}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
 
+      {/* Posters */}
+      <div className="py-12">
+        <h2 className="poppins-extralight text-center text-2xl text-blue-900 md:text-3xl">Our latest updates</h2>
+        <div className="mx-auto mt-3 h-1 w-16 rounded bg-yellow-600"></div>
 
-
+        <div className="poster-wrap mt-10 overflow-hidden">
+          <div className="poster-track flex w-max">
+            {[...POSTERS, ...POSTERS].map((poster, index) => {
+              const copy = index >= POSTERS.length // loop ke liye duplicate
+              return (
+                <a
+                  key={index}
+                  href={poster}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-hidden={copy}
+                  tabIndex={copy ? -1 : 0}
+                  className="mr-4 block w-56 shrink-0 md:w-64"
+                >
+                  <img src={poster} alt={`Poster ${(index % POSTERS.length) + 1}`} className="h-auto w-full rounded-lg shadow-md" />
+                </a>
+              )
+            })}
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}
 
 export default BlogSection
